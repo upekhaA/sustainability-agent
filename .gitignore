@@ -1,0 +1,12 @@
+# Environment & secrets
+.env
+__pycache__/
+*.pyc
+
+# Output data
+extracted_data/
+emissions_data/
+reports/
+
+# OS
+.DS_Store
